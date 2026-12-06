@@ -148,14 +148,14 @@ CheXGround is built upon [Libra](https://github.com/X-iZhang/Libra) and [Groma](
 ## If you find this work useful, please cite us!
 
 ```bibtex
-@misc{chexground,
-  title={CheXGround: Anatomical Region Tokens for Grounded Longitudinal Chest X-ray Interpretation},
-  author={Adonay Demewez Gebremedhin and Wessam Shehieb and Sara Alansari and Mohamad Alansari and Muzammal Naseer and Sajid Javed and Naoufel Werghi},
-  year={2026},
-  eprint={2608.30758},
-  archivePrefix={arXiv},
-  primaryClass={cs.CV},
-  url={https://arxiv.org/abs/2608.30758},
+@inproceedings{gebremedhin2026chexground,
+  title = {{CheXGround}: Anatomical Region Tokens for Grounded Longitudinal Chest X-ray Interpretation},
+  author = {Gebremedhin, Adonay Demewez and Shehieb, Wessam and Alansari, Sara and Alansari, Mohamad and Naseer, Muzammal and Javed, Sajid and Werghi, Naoufel},
+  booktitle = {Proceedings of the British Machine Vision Conference (BMVC)},
+  year = {2026},
+  publisher = {BMVA},
+  doi = {10.5244/C.40.231},
+  url = {https://doi.org/10.5244/C.40.231}
 }
 ```
 
